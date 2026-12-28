@@ -32,7 +32,6 @@ jobs:
 
       - name: Build Debug APK
         run: |
-          rm -rf doubletake/doubletake
           git clone --depth 1 https://github.com/moliveirass/doubletake-old-b95fdec6b0579817227f17e1100c00c12c4681a6.git
           rm -f app/libs/*.aar
           chmod +x ./build.sh ./gradlew
