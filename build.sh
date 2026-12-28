@@ -33,4 +33,4 @@ sed -i 's|return fmt.Errorf("SETUP response omitted eventPort")|if !modernContro
 
 # might rewrite entire thing
 go get -tool "golang.org/x/mobile/cmd/gobind@${GOMOBILE_VERSION}"
-gomobile bind -v -trimpath -ldflags="-buildid= -extldflags=-Wl,-z,max-page-size=16384" -target android -androidapi 26 -o $OUT_DIR/airplaylib.aar ./airplaylib/ # -overlay $(realpath ../overlay.json)
+gomobile bind -v -trimpath -ldflags="-buildid= -extldflags=-Wl,-z,max-page-size=16384" -target android -androidapi 26 -o $OUT_DIR/airplaylib-out.aar ./airplaylib/ # -overlay $(realpath ../overlay.json)
