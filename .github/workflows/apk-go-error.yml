@@ -1,4 +1,4 @@
-name: Generate APK
+name: Generate APK Old
 
 env:
   main_project_module: app

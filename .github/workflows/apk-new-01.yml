@@ -1,0 +1,46 @@
+name: Generate APK New 01
+
+env:
+  main_project_module: app
+
+on:
+  push:
+    branches:
+      - "**"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          submodules: recursive
+
+      - name: Use JDK
+        uses: actions/setup-java@v6
+        with:
+          distribution: "zulu"
+          java-version: "21"
+          cache: "gradle"
+
+      - name: Use Go
+        uses: actions/setup-go@v7
+        with:
+          go-version: "1.25.10"
+          cache-dependency-path: doubletake/doubletake/go.mod
+
+      - name: Build Debug APK
+        run: |
+          rm -rf doubletake/doubletake
+          git clone --depth 1 https://github.com/moliveirass/doubletake-old-b95fdec6b0579817227f17e1100c00c12c4681a6.git
+          rm -f app/libs/*.aar
+          chmod +x ./build.sh ./gradlew
+          ./build.sh
+          ./gradlew assembleDebug --stacktrace
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-display-mirror-debug
+          path: ${{ env.main_project_module }}/build/outputs/apk/debug/*.apk
