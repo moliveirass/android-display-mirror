@@ -1,21 +1,21 @@
 # Screen Mirroring Manager for Android
 
-[![Stars](https://img.shields.io/github/stars/jqssun/android-display-mirror?label=stars&logo=GitHub)](https://github.com/jqssun/android-display-mirror/stargazers)
-[![GitHub](https://img.shields.io/github/downloads/jqssun/android-display-mirror/total?label=GitHub&logo=GitHub)](https://github.com/jqssun/android-display-mirror/releases)
-[![license](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://github.com/jqssun/android-display-mirror/blob/main/LICENSE)
-[![build](https://img.shields.io/github/actions/workflow/status/jqssun/android-display-mirror/apk.yml?label=build)](https://github.com/jqssun/android-display-mirror/actions/workflows/apk.yml)
-[![release](https://img.shields.io/github/v/release/jqssun/android-display-mirror)](https://github.com/jqssun/android-display-mirror/releases)
+[![Stars](https://img.shields.io/github/stars/jqssun/android-display-mirror?label=stars&logo=GitHub)](https://github.com/moliveirass/android-display-mirror/stargazers)
+[![GitHub](https://img.shields.io/github/downloads/jqssun/android-display-mirror/total?label=GitHub&logo=GitHub)](https://github.com/moliveirass/android-display-mirror/releases)
+[![license](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://github.com/moliveirass/android-display-mirror/blob/main/LICENSE)
+[![build](https://img.shields.io/github/actions/workflow/status/jqssun/android-display-mirror/apk.yml?label=build)](https://github.com/moliveirass/android-display-mirror/actions/workflows/apk.yml)
+[![release](https://img.shields.io/github/v/release/jqssun/android-display-mirror)](https://github.com/moliveirass/android-display-mirror/releases)
 
 **Mirror** is an all-in-one application that forwards your screen content to external displays and expands Android's built-in screen mirroring capabilities. It creates virtual displays and supports screen sharing to:
-- AirPlay receivers (Apple tvOS and macOS built-in receivers, or third-party receivers using [AirPlay Server for Android](https://github.com/jqssun/android-airplay-server) or [UxPlay](https://github.com/FDH2/UxPlay))
+- AirPlay receivers (Apple tvOS and macOS built-in receivers, or third-party receivers using [AirPlay Server for Android](https://github.com/moliveirass/android-airplay-server) or [UxPlay](https://github.com/FDH2/UxPlay))
 - [DisplayLink](https://www.synaptics.com/products/displaylink-graphics) adapters connected to the device via USB host mode
 - [Moonlight](https://github.com/moonlight-stream) ([Nvidia GameStream](https://www.nvidia.com/en-us/support/gamestream/)) clients with remote control support via the built-in [Sunshine](https://github.com/lizardbyte/sunshine) server
 
-It can be used in conjunction with [**Extend**](https://github.com/jqssun/android-display-extend) to turn any connected display or sink device into a secondary display where you can cast and control any application. You can also use this with [**AirPlay Server for Android**](https://github.com/jqssun/android-airplay-server) or [**Moonlight for Android**](https://github.com/moonlight-stream/moonlight-android) to create a dummy display that stays in Picture-in-Picture.
+It can be used in conjunction with [**Extend**](https://github.com/moliveirass/android-display-extend) to turn any connected display or sink device into a secondary display where you can cast and control any application. You can also use this with [**AirPlay Server for Android**](https://github.com/moliveirass/android-airplay-server) or [**Moonlight for Android**](https://github.com/moonlight-stream/moonlight-android) to create a dummy display that stays in Picture-in-Picture.
 
 [<img height="48" alt="Get it on Google Play" src="https://jqssun.github.io/images/badges/google-play-store.svg">](https://play.google.com/store/apps/details?id=io.github.jqssun.displaymirror)
 [<img height="48" alt="Get it on F-Droid" src="https://jqssun.github.io/images/badges/fdroid.svg">](https://f-droid.org/packages/io.github.jqssun.displaymirror)
-[<img height="48" alt="Get it on GitHub" src="https://jqssun.github.io/images/badges/github.svg">](https://github.com/jqssun/android-display-mirror/releases/latest)
+[<img height="48" alt="Get it on GitHub" src="https://jqssun.github.io/images/badges/github.svg">](https://github.com/moliveirass/android-display-mirror/releases/latest)
 
 <video loop src='https://github.com/user-attachments/assets/99fef870-894a-4cc0-9cd3-d1ebff6cfbb1' alt="demo" width="1200" style="display: block; margin: auto;"></video>
 
@@ -24,14 +24,14 @@ It can be used in conjunction with [**Extend**](https://github.com/jqssun/androi
 Mirror supports creating virtual displays and streaming to them without Shizuku. Remote input requires Shizuku: enable it in any supported mode (wireless debugging, USB debugging, or root) and grant access to this application. See [Shizuku documentation](https://shizuku.rikka.app/guide/setup/) for details. 
 
 ### Using with Extend
-Mirror gets pixels onto a display. What application runs on it, where it renders, and how input is routed are handled by [Extend](https://github.com/jqssun/android-display-extend). The two applications connect through Android's display system via `DisplayManager` API.
+Mirror gets pixels onto a display. What application runs on it, where it renders, and how input is routed are handled by [Extend](https://github.com/moliveirass/android-display-extend). The two applications connect through Android's display system via `DisplayManager` API.
 
 ## Compatibility
 
 - Any device on Android 8.0+ (no privileged access required)
 - (Optional) Receiver on the same subnet for AirPlay and Moonlight sinks
 - (Optional) USB 2 or higher for DisplayLink sinks
-- (Optional) [Extend](https://github.com/jqssun/android-display-extend) for managing the secondary display
+- (Optional) [Extend](https://github.com/moliveirass/android-display-extend) for managing the secondary display
 - (Optional) [Shizuku](https://github.com/RikkaApps/Shizuku) for hidden API access
 
 ## Features
@@ -94,7 +94,7 @@ git submodule update --init --recursive
 ./build.sh && ./gradlew assembleDebug
 ```
 
-Check out the [CI](https://github.com/jqssun/android-display-mirror/blob/main/.github/workflows/apk.yml) for reproducible build instructions.
+Check out the [CI](https://github.com/moliveirass/android-display-mirror/blob/main/.github/workflows/apk.yml) for reproducible build instructions.
 
 ## Credits
 

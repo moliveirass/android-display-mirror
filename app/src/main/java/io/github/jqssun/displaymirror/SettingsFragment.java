@@ -107,7 +107,7 @@ public class SettingsFragment extends Fragment {
                 startActivity(
                     new Intent(
                         Intent.ACTION_VIEW,
-                        Uri.parse("https://github.com/jqssun/android-display-mirror"))));
+                        Uri.parse("https://github.com/moliveirass/android-display-mirror"))));
 
     view.findViewById(R.id.shizuku_btn)
         .setOnClickListener(

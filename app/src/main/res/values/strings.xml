@@ -72,7 +72,7 @@
     <string name="version_format">Version: %1$s (Android %2$s)</string>
     <string name="version_unknown">Version: Unknown</string>
     <string name="export_log_needs_shizuku">Exporting log files requires Shizuku permission</string>
-    <string name="website_label">Source: github.com/jqssun/android-display-mirror</string>
+    <string name="website_label">Source: github.com/moliveirass/android-display-mirror</string>
 
     <!-- fragment_home -->
     <string name="shizuku_permission_status">Shizuku</string>

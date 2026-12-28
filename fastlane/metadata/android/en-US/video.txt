@@ -1,1 +1,1 @@
-https://github.com/jqssun/android-display-mirror/releases/download/v0.0.1/demo.mp4
+https://github.com/moliveirass/android-display-mirror/releases/download/v0.0.1/demo.mp4

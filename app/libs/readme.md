@@ -1,1 +1,1 @@
-lib files aar
+lib files aar -mo

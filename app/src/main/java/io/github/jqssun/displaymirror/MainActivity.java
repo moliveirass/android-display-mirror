@@ -59,7 +59,7 @@ public class MainActivity extends AppCompatActivity {
   public static final String SCREEN_SETTINGS = "settings";
   public static final String SOURCE_EXTEND_OVERVIEW = "extend_overview";
   private static final Uri EXTEND_PROJECT_URI =
-      Uri.parse("https://github.com/jqssun/android-display-extend");
+      Uri.parse("https://github.com/moliveirass/android-display-extend");
 
   static {
     Shell.enableVerboseLogging = BuildConfig.DEBUG;
