@@ -18,4 +18,4 @@
 	url = https://github.com/xiph/opus.git
 [submodule "doubletake/doubletake"]
 	path = doubletake/doubletake
-	url = https://github.com/moliveirass/doubletake-old-b95fdec6b0579817227f17e1100c00c12c4681a6.git
+	url = https://github.com/omarroth/doubletake.git
